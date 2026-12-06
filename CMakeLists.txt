@@ -1,6 +1,10 @@
 cmake_minimum_required(VERSION 4.3)
 project(fontpack_extension)
 
+if(ANDROID AND NOT ANDROID_ABI STREQUAL "arm64-v8a")
+    message(FATAL_ERROR "Android 仅支持 arm64-v8a")
+endif()
+
 set(CMAKE_CXX_STANDARD 20)
 
 add_library(fontpack_extension SHARED

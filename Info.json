@@ -10,7 +10,7 @@
   "support": {
     "android": {
       "arm64": true,
-      "arm": true
+      "arm": false
     },
     "windows": {
       "x64": false,
